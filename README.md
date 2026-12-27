@@ -284,10 +284,10 @@ CalcTree/
 
 | Member | Main Contribution |
 |---|---|
-| Member 1 | [Name and contribution] |
-| Member 2 | [Name and contribution] |
-| Member 3 | [Name and contribution] |
-| Member 4 | [Name and contribution] |
+| Member 1 | [Quang - Project coordination, core system integration, and overall implementation.] |
+| Member 2 | [Hung - Expression parsing, notation conversion, and expression-tree construction.] |
+| Member 3 | [Dung - Mathematical operations, including evaluation, symbolic differentiation, and simplification.] |
+| Member 4 | [Tuan Anh - User interface, visualization, testing, and project documentation.] |
 
 ---
 
